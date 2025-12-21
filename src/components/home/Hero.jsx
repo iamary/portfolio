@@ -11,7 +11,7 @@ const Hero = () => {
           <div className="h-full flex items-center">
             <div className="space-y-7 lg:space-y-8 sm:max-w-xl lg:max-w-screen-md">
               <h1 className="main-title">
-                I&#8217;m Sijal Manandhar, a developer who loves to innovate.{" "}
+                I&#8217;m Aryaman shrestha, a developer who loves to innovate.{" "}
                 <Emoji symbol="👋🏻" label="wave" />
               </h1>
 

@@ -26,5 +26,5 @@ The website is hosted on GitHub Pages, with automatic deployment upon updates to
 
 Feel free to connect with me for collaborations or inquiries:
 
-- **GitHub:** [@sam4web](https://github.com/sam4web/)
-- **Email:** [sijal.m06@gmail.com](mailto:sijal.m06@gmail.com)
+- **GitHub:** [@aryweb](https://github.com/iamary/)
+- **Email:** [aryamansth2020@gmail.com](mailto:aryamansth2020@gmail.com)

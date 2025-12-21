@@ -31,7 +31,7 @@ const Footer = () => {
               <br className="hidden sm:block" />{" "}
               <a
                 className="text-primary font-medium hover:underline"
-                href="https://github.com/sam4web/"
+                href="https://github.com/iamary/"
               >
                 Sam4Web
               </a>{" "}
